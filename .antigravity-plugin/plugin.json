@@ -1,0 +1,29 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "ez-invoicing",
+  "displayName": "EZ Invoicing",
+  "version": "1.0.0",
+  "description": "Prepare, check and send UAE e-invoices (PINT AE over Peppol) from your assistant, stop a sending in time and see what was delivered.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Which of my invoices are not delivered yet?",
+    "Prepare an invoice for 10 hours of consulting at 450 AED plus VAT",
+    "Why was my last invoice rejected?"
+  ],
+  "author": {
+    "name": "PROST TECHNOLOGIES FZE LLC",
+    "url": "https://ez-invoicing.com"
+  },
+  "homepage": "https://ez-invoicing.com/ai-assistants/",
+  "license": "MIT",
+  "keywords": [
+    "e-invoicing",
+    "uae",
+    "peppol",
+    "pint-ae",
+    "vat",
+    "invoice",
+    "credit-note"
+  ],
+  "repository": "https://github.com/Malyshev2222/ez-invoicing-connector"
+}

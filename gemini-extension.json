@@ -1,0 +1,10 @@
+{
+  "name": "ez-invoicing",
+  "version": "1.0.0",
+  "description": "Prepare, check and send UAE e-invoices (PINT AE over Peppol) from your assistant, stop a sending in time and see what was delivered.",
+  "mcpServers": {
+    "ez-invoicing": {
+      "httpUrl": "https://app.ez-invoicing.com/mcp"
+    }
+  }
+}

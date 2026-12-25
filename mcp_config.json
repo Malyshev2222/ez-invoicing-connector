@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "ez-invoicing": {
+      "url": "https://app.ez-invoicing.com/mcp"
+    }
+  }
+}
