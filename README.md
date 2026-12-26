@@ -20,10 +20,11 @@ The assistant opens the EZ Invoicing sign-in. You choose the companies and one o
 - Which of my invoices are not delivered yet?
 - Prepare an invoice to Gulf Trading LLC for 10 hours of consulting at 450 AED plus VAT. Do not send it.
 - Prepare a credit note for 2 hours on my last invoice.
+- Check this e-invoice XML and tell me what to fix.
 
 ## Tools
 
-`list_companies`, `find_customers`, `list_invoices`, `get_invoice`, `create_invoice_draft`, `update_invoice_draft`, `create_credit_note_draft`, `send_invoice`, `stop_sending`
+`list_companies`, `find_customers`, `list_invoices`, `get_invoice`, `create_invoice_draft`, `update_invoice_draft`, `create_credit_note_draft`, `send_invoice`, `stop_sending`, `validate_pint_ae_xml`
 
 EZ Invoicing issues tax invoices. It does not move money or take payments.
 
